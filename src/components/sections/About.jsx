@@ -2,7 +2,7 @@ import { ArrowUpRight, Code2, Palette, Smartphone } from 'lucide-react'
 import { siteConfig } from '../../data/siteConfig'
 import SectionHeading from '../layout/SectionHeading'
 import { UserRound, Mail, MapPin } from 'lucide-react'
-import perfil from '../../assets/images/about.png'
+import perfil from '../../assets/images/about.png '
 
 
 const highlights = [
